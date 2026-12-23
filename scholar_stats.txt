@@ -1,4 +1,4 @@
 # Google Scholar metrics: publications, citations, h-index (one per line or comma-separated)
-41
-2166
+37
+2178
 17
