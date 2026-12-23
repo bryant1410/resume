@@ -262,6 +262,7 @@
       tex.sprint("Google~Scholar")
       return
     end
+    kpse.record_input_file(path)  -- so latexmk tracks it as a dependency
     local content = f:read("*a")
     f:close()
 
